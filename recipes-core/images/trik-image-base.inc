@@ -27,6 +27,7 @@ IMAGE_INSTALL = "packagegroup-base \
 		trik-uart-ppp \
 		trik-mems \
 		python3-pip \
+		opencv \
 		packagegroup-ros2-base \
 "
 

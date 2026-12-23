@@ -20,6 +20,7 @@ RDEPENDS:${PN} += "\
 	protobuf-dev  \
 	rockchip-mpp-dev \
 	librga-dev \
+	opencv-dev \
 	libgles2-mesa-dev \
 	libgles3-mesa-dev \
 	trik-runtime-qt5-dev \
